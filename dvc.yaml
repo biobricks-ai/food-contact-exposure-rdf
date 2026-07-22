@@ -1,0 +1,5 @@
+stages:
+  build:
+    cmd: python stages/convert.py .bb/dependencies/nature-evidence-for-widespread-human/brick brick
+    deps: [stages/convert.py, .bb/dependencies.txt]
+    outs: [brick]

@@ -1,0 +1,27 @@
+{
+  "source_rows": 410,
+  "represented_rows": 410,
+  "source_nonempty_cells": 4625,
+  "mapped_nonempty_cells": 4625,
+  "aggregate_count_datums": 1755,
+  "tables": {
+    "s1_235_fccs_step_1a": {
+      "source_rows": 235,
+      "represented_rows": 235,
+      "source_fields": 10,
+      "fields_dispositioned": 10,
+      "row_coverage": 1,
+      "field_disposition_coverage": 1
+    },
+    "s2_175_fccs_step_2": {
+      "source_rows": 175,
+      "represented_rows": 175,
+      "source_fields": 13,
+      "fields_dispositioned": 13,
+      "row_coverage": 1,
+      "field_disposition_coverage": 1
+    }
+  },
+  "row_coverage": 1.0,
+  "mapped_cell_coverage": 1.0
+}

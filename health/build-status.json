@@ -1,0 +1,1 @@
+{"status":"validated-local-build","graph_integration":true,"source_rows":410,"represented_rows":410,"row_coverage":1.0,"mapped_cell_coverage":1.0,"tests":{"status":"passed","count":4},"ontology_health":{"status":"passed","score":95.5,"findings":0},"license_gate":"pass-with-attribution"}
